@@ -37,7 +37,8 @@ def asset_names(repo, text, version):
 for repo, path in FILES.items():
     file = ROOT / path
     text = file.read_text()
-    old = re.search(r'version "([^"]+)"', text)[1]
+    old = re.search(r'version "([^"]+)"|/download/v([^/"#]+)/', text)
+    old = old[1] or old[2]
     api = f"https://api.github.com/repos/aoyamashou/{repo}/releases/latest"
     release = json.loads(fetch(api))
     new = release["tag_name"].removeprefix("v")

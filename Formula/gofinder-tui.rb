@@ -1,7 +1,10 @@
 class GofinderTui < Formula
   desc "Terminal file manager derived from goFinder"
   homepage "https://github.com/aoyamashou/goFinder-TUI"
-  version "0.1.0"
+  livecheck do
+    url :stable
+    strategy :github_latest
+  end
 
   on_macos do
     on_arm do
@@ -25,11 +28,6 @@ class GofinderTui < Formula
       url "https://github.com/aoyamashou/goFinder-TUI/releases/download/v0.1.0/gf_linux_amd64.tar.gz"
       sha256 "315385cb963045100503e0b430130328e62c5613f2ba193d4e856d61ca0f67db"
     end
-  end
-
-  livecheck do
-    url :stable
-    strategy :github_latest
   end
 
   conflicts_with "gf", because: "both install a `gf` binary"
