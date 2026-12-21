@@ -1,9 +1,9 @@
 cask "gofinder" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.18.25"
-  sha256 arm:   "60d575f3a0d6351fed9e322653212070a8be821b93e54338965acc2bfc8f0d8c",
-         intel: "e8087c2b86a2456bbebc06c6cdda02fe7659f5c35771c4f9388c89250222b523"
+  version "0.18.26"
+  sha256 arm:   "46ce91665e64cdc7920642f05ae1f50b4303f7182ee75ac334cf07025645a1d0",
+         intel: "0e57142d10b52bd17308916a52ebf041b20be7e09436048b3f5e92c257a2bab9"
 
   url "https://github.com/aoyamashou/goFinder/releases/download/v#{version}/gofinder-#{version}-#{arch}.dmg"
   name "goFinder"
