@@ -1,6 +1,6 @@
 cask "tridog" do
-  version "0.10.2"
-  sha256 "faa8c1dd57b2818fc4f7e50aa60041f2c87dfcff4d08b635782fa7b86486b7f6"
+  version "1.0"
+  sha256 "14d4c046d52fd12b25e1554ae78f93ce5ce396a925439f921fdba53a09846616"
 
   url "https://github.com/aoyamashou/TriDog/releases/download/v#{version}/TriDog-#{version}.zip"
   name "TriDog"
