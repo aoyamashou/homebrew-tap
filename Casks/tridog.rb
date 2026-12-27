@@ -26,8 +26,7 @@ cask "tridog" do
   ]
 
   caveats <<~EOS
-    TriDog 使用自签名证书，未经 Apple 公证。首次打开若被拦截，请到
-    “系统设置 → 隐私与安全性”点击“仍要打开”。
-    之后还需在“隐私与安全性 → 辅助功能”中允许 TriDog。
+    TriDog 已使用 Developer ID 签名并通过 Apple 公证，可直接打开。
+    首次安装或升级到 1.0 后，需在“隐私与安全性 → 辅助功能”中允许 TriDog。
   EOS
 end
